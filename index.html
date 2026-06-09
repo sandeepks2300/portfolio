@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Sandeep K S</div>
+
+        <ul id="menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <button id="theme-toggle">🌙</button>
+            <button id="menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Sandeep.</span></h1>
+
+            <p>
+                Full Stack Software Engineer passionate about building
+                scalable web applications, cloud-native systems,
+                and AI-driven solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in">
+        <h2>About Me</h2>
+
+        <p>
+            I am a Full Stack Software Engineer with experience in Django,
+            Python, REST APIs, Docker and Kubernetes. I completed my MSc
+            in Artificial Intelligence and Robotics from the University
+            of Hertfordshire.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade-in">
+        <h2>Skills</h2>
+    
+        <div class="skills-grid">
+    
+            <div class="skill-card">
+                <i class="devicon-python-plain colored"></i>
+                <p>Python</p>
+            </div>
+    
+            <div class="skill-card">
+                <i class="devicon-django-plain"></i>
+                <p>Django</p>
+            </div>
+    
+            <div class="skill-card">
+                <i class="devicon-javascript-plain colored"></i>
+                <p>JavaScript</p>
+            </div>
+    
+            <div class="skill-card">
+                <i class="devicon-react-original colored"></i>
+                <p>React</p>
+            </div>
+    
+            <div class="skill-card">
+                <i class="devicon-docker-plain colored"></i>
+                <p>Docker</p>
+            </div>
+    
+            <div class="skill-card">
+                <i class="devicon-kubernetes-plain colored"></i>
+                <p>Kubernetes</p>
+            </div>
+    
+            <!-- <div class="skill-card">
+                <i class="devicon-amazonwebservices-original colored"></i>
+                <p>AWS</p>
+            </div> -->
+    
+            <div class="skill-card">
+                <i class="devicon-postgresql-plain colored"></i>
+                <p>PostgreSQL</p>
+            </div>
+    
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade-in">
+        <h2>Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>AI Plant Disease Detection</h3>
+                <p>
+                    Django + TensorFlow platform that analyses
+                    agricultural data and predicts plant diseases.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Django</span>
+                    <span>TensorFlow</span>
+                    <span>Python</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Customer Acquisition Platform</h3>
+
+                <p>
+                    High-traffic backend built using Django,
+                    PostgreSQL, Redis, Docker and Kubernetes.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Django</span>
+                    <span>Docker</span>
+                    <span>Kubernetes</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="fade-in">
+        <h2>Certifications</h2>
+
+        <ul class="cert-list">
+            <li>AWS Cloud Practitioner</li>
+            <li>Fundamentals of AI & ML - AWS</li>
+            <li>Foundations of AI & ML - Microsoft</li>
+            <li>Generative AI Mastermind</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade-in">
+        <h2>Contact Me</h2>
+
+        <p>Email: kssandeep230@gmail.com</p>
+        <p>Phone: +44 7407 483963</p>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Sandeep K S</p>
+        <p>Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
